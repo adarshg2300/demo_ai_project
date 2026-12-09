@@ -34,7 +34,7 @@ export const profileData = {
   location: "India",
   email: "adarsh.gupta@example.com",
   social: {
-    github: "https://github.com/adarshgupta",
+    github: "https://github.com/adarshg2300",
     linkedin: "https://linkedin.com/in/adarshgupta",
     twitter: "https://x.com/adarshgupta",
   },
@@ -206,6 +206,16 @@ export const profileData = {
       techStack: ["Kotlin", "OkHttp", "Gradle Plugin", "Coroutines"],
       metrics: "Debug SDK • Zero Prod Overhead",
       githubUrl: "https://github.com/adarshgupta",
+    },
+    {
+      title: "Demo AI Profile",
+      subtitle: "Static Next.js Developer Portfolio",
+      category: "Tools",
+      description:
+        "Fast, static-exported Next.js App Router developer portfolio with modular profile configuration, interactive project filters, and responsive UI.",
+      techStack: ["Next.js", "TypeScript", "React", "Static Export"],
+      metrics: "100% Static • App Router",
+      githubUrl: "https://github.com/adarshg2300/demo_ai_project",
     },
   ] as ProjectItem[],
 };
