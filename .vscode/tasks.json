@@ -1,0 +1,32 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Next.js: Dev Server (Local :3005)",
+      "type": "shell",
+      "command": "npm run dev -- -p 3005",
+      "options": {
+        "env": {
+          "PATH": "/home/user/Pictures/MSP/.tools/node/bin:/home/user/.local/bin:${env:PATH}"
+        }
+      },
+      "isBackground": true,
+      "problemMatcher": [],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "Next.js: Build Static Export",
+      "type": "shell",
+      "command": "npm run build",
+      "options": {
+        "env": {
+          "PATH": "/home/user/Pictures/MSP/.tools/node/bin:/home/user/.local/bin:${env:PATH}"
+        }
+      },
+      "problemMatcher": []
+    }
+  ]
+}

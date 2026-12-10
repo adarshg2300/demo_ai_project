@@ -1,0 +1,12 @@
+{
+  "terminal.integrated.env.linux": {
+    "PATH": "/home/user/Pictures/MSP/.tools/node/bin:/home/user/.local/bin:${env:PATH}"
+  },
+  "editor.tabSize": 2,
+  "editor.formatOnSave": true,
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "liveServer.settings.root": "/out",
+  "files.exclude": {
+    "**/.next": true
+  }
+}
