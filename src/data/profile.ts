@@ -25,23 +25,23 @@ export interface ProjectItem {
 }
 
 export const profileData = {
-  name: "Adarsh Gupta",
-  initials: "AG",
+  name: "Krishna Mohan Singh",
+  initials: "KMS",
   title: "Software Engineer & Android Developer",
   tagline:
     "Crafting fast, reliable, and user-centric Android applications with Kotlin, Jetpack Compose, and scalable software architecture.",
   availability: "Open to Software & Android Engineering Roles",
   location: "India",
-  email: "adarsh.gupta@example.com",
+  email: "krishna.singh@example.com",
   social: {
     github: "https://github.com/adarshg2300",
-    linkedin: "https://linkedin.com/in/adarshgupta",
-    twitter: "https://x.com/adarshgupta",
+    linkedin: "https://linkedin.com/in/krishnamohansingh",
+    twitter: "https://x.com/krishnamohansingh",
   },
   about: {
     heading: "Engineering mobile experiences that feel effortless.",
     paragraphs: [
-      "I am Adarsh Gupta, a Software Engineer specializing in native Android development. I focus on building responsive, maintainable, and production-grade mobile applications that solve real user problems at scale.",
+      "I am Krishna Mohan Singh, a Software Engineer specializing in native Android development. I focus on building responsive, maintainable, and production-grade mobile applications that solve real user problems at scale.",
       "From modern declarative UIs in Jetpack Compose to offline-first data layers, background sync, and clean modular architectures, I care deeply about code quality, app performance, and thoughtful user experiences.",
     ],
     stats: [
