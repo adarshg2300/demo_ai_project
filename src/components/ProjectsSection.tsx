@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import { profileData, ProjectItem } from "@/data/profile";
+import Link from "next/link";
 import { ExternalLinkIcon, GithubIcon } from "./Icons";
 
 type CategoryFilter = "All" | ProjectItem["category"];
@@ -65,6 +66,12 @@ export function ProjectsSection() {
               </div>
 
               <div className="project-links">
+                <Link
+                  href={`/projects/${project.slug}`}
+                  className="project-link accent-btn"
+                >
+                  <span>View Project</span>
+                </Link>
                 <a
                   href={project.githubUrl}
                   target="_blank"
