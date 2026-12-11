@@ -1,4 +1,5 @@
 import React from "react";
+import Link from "next/link";
 import { profileData } from "@/data/profile";
 import { Navbar } from "@/components/Navbar";
 import { ProjectsSection } from "@/components/ProjectsSection";
@@ -64,10 +65,10 @@ export default function HomePage() {
               <p className="hero-tagline">{profileData.tagline}</p>
 
               <div className="hero-actions">
-                <a href="#projects" className="btn btn-primary">
+                <Link href="/projects" className="btn btn-primary">
                   <span>View Projects</span>
                   <ArrowRightIcon size={16} />
-                </a>
+                </Link>
                 <a href="#contact" className="btn btn-secondary">
                   <span>Contact Me</span>
                 </a>
