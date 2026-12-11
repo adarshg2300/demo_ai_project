@@ -855,6 +855,19 @@ button {
   color: var(--android);
 }
 
+.project-link.accent-btn {
+  padding: 6px 12px;
+  border-radius: 8px;
+  background: var(--android-soft);
+  border: 1px solid var(--border-accent);
+  color: var(--android);
+}
+
+.project-link.accent-btn:hover {
+  background: var(--android);
+  color: #04130a;
+}
+
 /* Contact */
 .contact-card {
   position: relative;
@@ -999,6 +1012,167 @@ button {
 
   .contact-card {
     padding: 38px 20px;
+  }
+}
+
+/* Project Details Page */
+.project-detail-container {
+  padding-top: 36px;
+  padding-bottom: 72px;
+}
+
+.detail-header-nav {
+  margin-bottom: 24px;
+}
+
+.back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--android);
+  transition: opacity 0.2s ease;
+}
+
+.back-btn:hover {
+  opacity: 0.85;
+}
+
+.project-detail-hero {
+  background: var(--bg-card);
+  border: 1px solid var(--border-accent);
+  border-radius: var(--radius-lg);
+  padding: 36px 32px;
+  margin-bottom: 32px;
+  backdrop-filter: blur(18px);
+}
+
+.hero-top-meta {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.project-detail-title {
+  font-size: clamp(2rem, 3.8vw, 3rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  margin-bottom: 8px;
+}
+
+.project-detail-subtitle {
+  font-size: 1.15rem;
+  color: var(--cyan);
+  font-weight: 500;
+  margin-bottom: 24px;
+}
+
+.project-detail-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.project-detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 28px;
+  align-items: start;
+}
+
+.detail-main-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.detail-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.detail-section-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 24px;
+}
+
+.detail-card-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 14px;
+  color: var(--text);
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 10px;
+}
+
+.detail-body-text {
+  font-size: 0.96rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+.detail-feature-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.detail-feature-list li {
+  position: relative;
+  padding-left: 20px;
+  font-size: 0.94rem;
+  color: var(--text-secondary);
+}
+
+.detail-feature-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 9px;
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--android);
+}
+
+.challenges-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.challenge-item {
+  background: rgba(7, 11, 20, 0.6);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 16px;
+}
+
+.challenge-heading {
+  font-size: 0.94rem;
+  font-weight: 600;
+  color: #f87171;
+  margin-bottom: 6px;
+}
+
+.solution-text {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.btn.full-width {
+  width: 100%;
+}
+
+@media (max-width: 960px) {
+  .project-detail-grid {
+    grid-template-columns: 1fr;
   }
 }
 
