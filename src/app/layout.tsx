@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: `${profileData.name} | ${profileData.title}`,
   description: profileData.tagline,
   keywords: [
-    "Krishna Mohan Singh",
+    "Shivang Gupta",
     "Software Engineer",
     "Android Developer",
     "Kotlin",
