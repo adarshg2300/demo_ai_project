@@ -2,8 +2,11 @@
 
 - **Feature Branch:** `ai/DAP-3-add-project-details-page-on-clic` → **Target Branch:** `dev`
 - **Protected Master Branch:** `master`
-- **Generated At:** 2026-12-11T09:22:03.987Z
-- **AI Engine:** gemini:gemini-3.5-flash-lite
+- **Generated At:** 2026-12-11T09:22:22.385Z
+- **AI Engine:** Fallback (Gemini API error (503): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand a)
 
 ## Description
 *Overview:* Currently, in the Projects section, each project card only shows a short summary with Source Code and Preview links. We need a dedicated Project Details page so users can click on "View Project" to open a new page with complete details about that project.
