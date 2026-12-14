@@ -507,6 +507,82 @@ button {
   color: var(--text-secondary);
 }
 
+/* Profile Card Dark Theme (Scoped to Profile Section Only) */
+.profile-card.profile-card-dark {
+  background: #0f172a;
+  border-color: rgba(255, 255, 255, 0.12);
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(255, 255, 255, 0.05);
+  color: #f8fafc;
+}
+
+.profile-card.profile-card-dark .avatar-inner {
+  background: #090d16;
+  color: #34d399;
+}
+
+.profile-card.profile-card-dark .profile-name {
+  color: #f8fafc;
+}
+
+.profile-card.profile-card-dark .profile-role {
+  color: #34d399;
+}
+
+.profile-card.profile-card-dark .profile-location {
+  color: #94a3b8;
+}
+
+.profile-card.profile-card-dark .code-window {
+  background: #0b1120;
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+.profile-card.profile-card-dark .code-window-bar {
+  background: #070b14;
+  border-bottom-color: rgba(255, 255, 255, 0.08);
+}
+
+.profile-card.profile-card-dark .code-filename {
+  color: #94a3b8;
+}
+
+.profile-card.profile-card-dark .code-block {
+  color: #e2e8f0;
+}
+
+.profile-card.profile-card-dark .tok-kw {
+  color: #c084fc;
+}
+
+.profile-card.profile-card-dark .tok-type {
+  color: #38bdf8;
+}
+
+.profile-card.profile-card-dark .tok-prop {
+  color: #7dd3fc;
+}
+
+.profile-card.profile-card-dark .tok-str {
+  color: #4ade80;
+}
+
+.profile-card.profile-card-dark .tok-fn {
+  color: #fbbf24;
+}
+
+.profile-card.profile-card-dark .stat-item {
+  background: #1e293b;
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+.profile-card.profile-card-dark .stat-value {
+  color: #f1f5f9;
+}
+
+.profile-card.profile-card-dark .stat-label {
+  color: #94a3b8;
+}
+
 /* Sections */
 .section {
   padding: 72px 0;
