@@ -108,7 +108,7 @@ export default function HomePage() {
 
             {/* Right Profile Card + Kotlin Snippet */}
             <aside className="hero-card-wrap" aria-label="Developer Profile Card">
-              <div className="profile-card profile-card-dark">
+              <div className="profile-card">
                 <div className="profile-card-header">
                   <div className="avatar-ring">
                     <div className="avatar-inner">{profileData.initials}</div>
